@@ -107,7 +107,7 @@ See the [`Software App/`](./Software%20App) folder for details and current limit
 
 ## Related
 
-This project is part of the broader **Signlytic AI** system - a bidirectional BSL translation pipeline featuring Video-SWIN-T sign recognition (100% Top-1 on 5,203 signs), Whisper speech recognition, Groq LLM translation, and Coqui XTTS v2 voice synthesis.
+This project is part of the broader **Signlytic AI** system - a bidirectional BSL translation pipeline featuring Video-SWIN-T sign recognition over a 5,203-sign dictionary (BSL-500 research model: 59.26% Top-1 on validation), Whisper speech recognition, Groq LLM translation, and Coqui XTTS v2 voice synthesis.
 
 - **Website:** https://signlytic-ai-website.vercel.app
 - **Live Demo:** https://signlytic-ai-website.vercel.app/demo
