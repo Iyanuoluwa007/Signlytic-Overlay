@@ -1,6 +1,6 @@
 # Privacy: Signlytic AI browser extension
 
-Covers extension version 0.4.6, released 28 December 2026. Written from the
+Covers extension version 0.4.7, released 28 December 2026. Written from the
 extension's own source code, which is public in
 [Signlytic_AI](https://github.com/Iyanuoluwa007/Signlytic_AI/tree/main/signlytic-extension).
 This is a research prototype in beta, not a finished product.
@@ -159,6 +159,13 @@ Versions from 0.4.5 on do not ask for them.
   "Site access" to "On click" or to specific sites. The extension then runs
   only where you allow it.
 
+## Fixed in 0.4.7
+
+Version 0.4.7 changes how signs are played, not what is read or where it is
+sent, with one correction. This statement said for 0.4.6 that YouTube's own
+"Click for settings" notice was left out. It was not: its words were signed,
+and looked up, like any caption. From 0.4.7 they are left out.
+
 ## Fixed in 0.4.6
 
 We would rather tell you than have you find out. Version 0.4.5 had these
@@ -213,7 +220,7 @@ messages between them. To see every request the extension makes, open Chrome's
 developer tools on the signing panel and watch the Network tab while a
 captioned video plays.
 
-The 0.4.6 zip can be rebuilt from the source and checked against the download;
+The 0.4.7 zip can be rebuilt from the source and checked against the download;
 how is in
 [RELEASING.md](https://github.com/Iyanuoluwa007/Signlytic_AI/blob/main/docs/RELEASING.md).
 
