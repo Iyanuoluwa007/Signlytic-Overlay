@@ -72,6 +72,7 @@ Real-time BSL signing overlay for Chrome. Works on any website with captions.
 **[Download Beta v0.4.5](https://github.com/Iyanuoluwa007/Signlytic-Overlay/releases/download/v0.4.5/signlytic-extension.zip)** or see the [install page](https://signlytic-ai-website.vercel.app/extension).
 
 See the [`Extension/`](./Extension) folder for source code and install instructions.
+What it reads, sends and stores is in the [privacy statement](./Extension/PRIVACY.md).
 
 ---
 

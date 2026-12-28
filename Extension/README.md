@@ -78,6 +78,13 @@ signlytic-extension/
 
 ---
 
+## Privacy
+
+What the extension reads, what it sends and to whom, what it stores, and why
+it needs each permission: [PRIVACY.md](PRIVACY.md).
+
+---
+
 ## Known Limitations (Beta)
 
 - Chrome only (Chromium-based browsers should work)
