@@ -1,6 +1,6 @@
 # Privacy: Signlytic AI browser extension
 
-Covers extension version 0.4.7, released 28 December 2026. Written from the
+Covers extension version 0.4.8, released 28 December 2026. Written from the
 extension's own source code, which is public in
 [Signlytic_AI](https://github.com/Iyanuoluwa007/Signlytic_AI/tree/main/signlytic-extension).
 This is a research prototype in beta, not a finished product.
@@ -52,7 +52,7 @@ anything you type, except text you type into its own box in Manual mode.
 | What | Where it goes | When |
 |------|---------------|------|
 | One word at a time, as a BSL sign name such as `MEETING` | Our website, `signlytic-ai-website.vercel.app` | When a caption contains a word whose sign is not among the 192 built into the extension and has not been fetched before |
-| A request for the 3D avatar | Our website | The first time you use 3D mode. It is then kept on your computer |
+| A request for the 3D avatar | Our website | The first time you use 3D mode. It is then kept on your computer, and fetched again only if the saved copy is damaged or a download stops part way |
 | A request for two fonts | Google Fonts | When the signing panel or the settings popup opens |
 | Sound from your microphone | Google, through Chrome's speech recognition | Only while the microphone is in use |
 
@@ -159,6 +159,13 @@ Versions from 0.4.5 on do not ask for them.
   "Site access" to "On click" or to specific sites. The extension then runs
   only where you allow it.
 
+## Changed in 0.4.8
+
+Version 0.4.8 changes how signs are played, not what is read or where it is
+sent. One thing is new: if the saved 3D avatar on your computer is damaged, it
+is deleted and fetched again from our website, and a download of it that stops
+part way is tried once more. Before, a damaged copy left the panel in 2D.
+
 ## Fixed in 0.4.7
 
 Version 0.4.7 changes how signs are played, not what is read or where it is
@@ -220,7 +227,7 @@ messages between them. To see every request the extension makes, open Chrome's
 developer tools on the signing panel and watch the Network tab while a
 captioned video plays.
 
-The 0.4.7 zip can be rebuilt from the source and checked against the download;
+The 0.4.8 zip can be rebuilt from the source and checked against the download;
 how is in
 [RELEASING.md](https://github.com/Iyanuoluwa007/Signlytic_AI/blob/main/docs/RELEASING.md).
 
