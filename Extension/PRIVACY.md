@@ -1,21 +1,22 @@
 # Privacy: Signlytic AI browser extension
 
-Covers extension version 0.4.5, released 28 December 2026. Written from the
+Covers extension version 0.4.6, released 28 December 2026. Written from the
 extension's own source code, which is public in
 [Signlytic_AI](https://github.com/Iyanuoluwa007/Signlytic_AI/tree/main/signlytic-extension).
 This is a research prototype in beta, not a finished product.
 
 ## The short version
 
-- It reads the captions on the page you are watching, and nothing else on the
-  page.
+- It reads the captions on the page you are watching. It is meant to read
+  nothing else on the page, though on some sites it can pick up other text
+  near a video (see "What it reads").
 - It turns those captions into BSL sign names on your computer. The sentence
   itself is never sent anywhere.
 - To show a sign it does not already have, it asks our website for that one
   word. So our website does receive many of the words from your captions, one
   at a time, including names.
 - It uses the microphone only if you choose Microphone mode, or in Auto mode on
-  a video page with no captions. When it does, Chrome sends what the microphone
+  a video page with no captions, and only in the tab you are looking at. When it does, Chrome sends what the microphone
   hears to Google to be turned into text. That is how speech recognition works
   in Chrome, and we do not control it.
 - There is no account, no advertising and no analytics in the extension. We do
@@ -23,19 +24,23 @@ This is a research prototype in beta, not a finished product.
 
 ## What it reads
 
-**Captions.** On YouTube, BBC iPlayer, Netflix, Amazon Prime Video, Channel 4,
-Disney+ and Apple TV+, it reads the text inside the caption box. On any other
-site it looks for page elements whose names contain "subtitle" or
-"caption-window" and reads the text inside those. It watches the page for
-changes so that it notices when a new caption appears, but the only text it
-reads is the caption text.
+**Captions.** On YouTube, BBC iPlayer, Netflix, Amazon Prime Video (on Amazon
+and on `primevideo.com`), Channel 4, Disney+, Apple TV+ and Vimeo, it reads the
+text inside the caption box. On any other site, and only on a page that has a
+video on it, it looks for page elements whose names contain "subtitle" or
+"caption-window" and reads the text inside those. That guess can be wrong: if a
+page names some other text "subtitle", such as a heading next to the video, the
+extension reads and signs that text too. It watches the page for changes so
+that it notices when a new caption appears. On YouTube it leaves out the
+player's own "Click for settings" notice.
 
 **The address of the page.** It looks at the site name (for example
 `youtube.com`), and on Amazon and the BBC at the start of the page's path, to
 choose the right caption box, to decide whether the page is a video page, to
 skip browser pages such as `chrome://`, and to honour the list of sites you
-have told it to leave alone. It does not keep or send a record of the pages you
-visit.
+have told it to leave alone. It also notices when the address changes, as it
+does on YouTube when you move to the next video, so that it can stop signing
+the last one. It does not keep or send a record of the pages you visit.
 
 **The microphone,** only in the cases listed under "The microphone" below.
 
@@ -57,8 +62,9 @@ Some detail on the first row, because it matters most:
   and words are reduced to their root ("making" becomes `MAKE`).
 - A sign that has been fetched once is saved on your computer and not asked for
   again.
-- A word with no sign, which includes most names, is asked for every time it
-  appears. It is then fingerspelled.
+- A word with no sign, which includes most names, is asked for once while the
+  signing panel is open, and again only after the page is reloaded. It is
+  fingerspelled.
 - The request does not say which website you were on or what you were watching.
   It is made by the extension's own signing panel, not by the web page, so the
   browser labels it with the extension's address rather than the page's. It
@@ -88,20 +94,30 @@ remembers your answer for that website.
 
 The microphone is used:
 
-- in **Microphone** mode, on every page where the panel is showing;
-- in **Auto** mode, which is the default, only on video pages, and only when no
-  captions have been found within about 5 seconds. The video pages are YouTube,
-  BBC iPlayer, Netflix, Prime Video on Amazon, Channel 4, Disney+, Apple TV+,
-  Vimeo, Twitch and Dailymotion. On Amazon and the BBC only the video pages
-  count, not shopping or news.
+- in **Microphone** mode, on pages where the panel is showing;
+- in **Auto** mode, which is the default, only on video pages, only while a
+  video is playing, and only when no captions have been found within about 5
+  seconds of it playing. Once captions have been read on a video, a pause in
+  them does not bring the microphone on. If captions appear while the
+  microphone is in use, the extension switches back to them and turns the
+  microphone off. The video pages are YouTube, BBC iPlayer, Netflix, Prime
+  Video (on Amazon and `primevideo.com`), Channel 4, Disney+, Apple TV+, Vimeo,
+  Twitch and Dailymotion. On Amazon and the BBC only the video pages count, not
+  shopping or news.
+
+In both modes only the tab you are looking at listens. When you switch to
+another tab the microphone stops, and it starts again when you come back.
 
 It is never used in **Captions** mode or **Manual** mode, never on any other
-website in Auto mode, and never while the extension is switched off.
+website in Auto mode, never on a site you have excluded, never after you close
+the panel, and never while the extension is switched off. Version 0.4.5 did not
+keep to the last three; see "Fixed in 0.4.6".
 
 ## What is stored on your computer
 
 - Your settings (2D or 3D, avatar, position, size, speed, caption source, on or
-  off) and the list of sites you have excluded. These use Chrome's synced
+  off) and the list of sites you have excluded. They are kept when the
+  extension or Chrome is updated. These use Chrome's synced
   storage, so if you have Chrome sync turned on they are saved to your Google
   account and follow you to your other computers.
 - Signs that have been fetched, and the 3D avatar, so they do not have to be
@@ -124,8 +140,13 @@ Removing the extension from Chrome deletes all of it.
 | `tabs` | To read the address of a tab, for the reasons under "The address of the page" |
 | `webNavigation` | To remove the signing panel when you leave a page |
 
+Chrome describes `tabs` and `webNavigation` together as "Read your browsing
+history". That is Chrome's general wording for what these permissions could
+allow. The extension uses them only as described above, and keeps no record of
+the pages you visit.
+
 Version 0.4.4 also asked for `activeTab` and `scripting`, which it never used.
-Version 0.4.5 no longer asks for them.
+Versions from 0.4.5 on do not ask for them.
 
 ## How to limit what it does
 
@@ -138,10 +159,35 @@ Version 0.4.5 no longer asks for them.
   "Site access" to "On click" or to specific sites. The extension then runs
   only where you allow it.
 
+## Fixed in 0.4.6
+
+We would rather tell you than have you find out. Version 0.4.5 had these
+problems, found in testing on the day it was released, and you should update if
+you have it:
+
+1. **Choosing Microphone in the popup started the microphone in every open
+   tab,** including while the extension was switched off, on excluded sites,
+   and on pages where you had closed the panel. Choosing Auto or Captions while
+   switched off also started caption reading again. The same was true of 0.4.4.
+   On a site you had already allowed to use the microphone, it could start
+   without Chrome asking again. Version 0.4.6 does nothing in a tab with no
+   panel, and switching off through any setting now removes the panel and
+   stops the microphone.
+2. **In Auto mode, a pause in the captions brought the microphone on,** for
+   example during a song's instrumental opening, and it stayed on after the
+   captions came back.
+3. **With two tabs showing the panel in Microphone mode, the tabs took the
+   microphone from each other** and restarted it many times a second.
+4. **An update of the extension, or of Chrome, put every setting back to its
+   default,** which switched an extension you had turned off back on.
+
+Version 0.4.6 also stops YouTube's growing captions from being signed several
+times over, clears the signs left from the last video when you move to the
+next, finds Vimeo's captions, and recognises `primevideo.com`.
+
 ## Fixed in 0.4.5
 
-We would rather tell you than have you find out. Version 0.4.4 had these
-problems, and you should update if you still have it:
+Version 0.4.4 had these problems:
 
 1. **The off switch only removed the panel from the page you were on.** Pages
    opened afterwards still got the panel and looked for captions, and in Auto
@@ -167,7 +213,7 @@ messages between them. To see every request the extension makes, open Chrome's
 developer tools on the signing panel and watch the Network tab while a
 captioned video plays.
 
-The 0.4.5 zip can be rebuilt from the source and checked against the download;
+The 0.4.6 zip can be rebuilt from the source and checked against the download;
 how is in
 [RELEASING.md](https://github.com/Iyanuoluwa007/Signlytic_AI/blob/main/docs/RELEASING.md).
 
