@@ -1,6 +1,6 @@
 # Privacy: Signlytic AI browser extension
 
-Covers extension version 0.4.8, released 28 December 2026. Written from the
+Covers extension version 0.4.9, released 28 December 2026. Written from the
 extension's own source code, which is public in
 [Signlytic_AI](https://github.com/Iyanuoluwa007/Signlytic_AI/tree/main/signlytic-extension).
 This is a research prototype in beta, not a finished product.
@@ -159,6 +159,13 @@ Versions from 0.4.5 on do not ask for them.
   "Site access" to "On click" or to specific sites. The extension then runs
   only where you allow it.
 
+## Changed in 0.4.9
+
+Version 0.4.9 changes the signs, not what is read or where it is sent. The
+first time the panel opens after the update, it deletes the signs saved on
+your computer, so signs you used before are fetched again from our website,
+once each, with the same request as before.
+
 ## Changed in 0.4.8
 
 Version 0.4.8 changes how signs are played, not what is read or where it is
@@ -227,7 +234,7 @@ messages between them. To see every request the extension makes, open Chrome's
 developer tools on the signing panel and watch the Network tab while a
 captioned video plays.
 
-The 0.4.8 zip can be rebuilt from the source and checked against the download;
+The 0.4.9 zip can be rebuilt from the source and checked against the download;
 how is in
 [RELEASING.md](https://github.com/Iyanuoluwa007/Signlytic_AI/blob/main/docs/RELEASING.md).
 
