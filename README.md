@@ -18,7 +18,7 @@ Part of **[Signlytic AI](https://github.com/Iyanuoluwa007/Signlytic_AI)**. This 
 
 | Product | Platform | Version | Download |
 |---------|----------|---------|----------|
-| Chrome Extension | Chrome | v0.4.4 beta | [signlytic-extension.zip](https://github.com/Iyanuoluwa007/Signlytic-Overlay/releases/download/v0.4.4/signlytic-extension.zip) |
+| Chrome Extension | Chrome | v0.4.5 beta | [signlytic-extension.zip](https://github.com/Iyanuoluwa007/Signlytic-Overlay/releases/download/v0.4.5/signlytic-extension.zip) |
 | Desktop App | Windows 11 | v0.3.11 beta | [Signlytic AI Setup 0.3.11.exe](https://github.com/Iyanuoluwa007/Signlytic-Overlay/releases/download/desktop-v0.3.11/Signlytic.AI.Setup.0.3.11.exe) |
 | Desktop App | macOS 13+ | v0.3.11 beta | [Signlytic AI-0.3.11-universal.dmg](https://github.com/Iyanuoluwa007/Signlytic-Overlay/releases/download/desktop-v0.3.11/Signlytic.AI-0.3.11-universal.dmg) |
 
@@ -69,7 +69,7 @@ A matching checksum shows the file is exactly the one published here and was not
 
 Real-time BSL signing overlay for Chrome. Works on any website with captions.
 
-**[Download Beta v0.4.4](https://github.com/Iyanuoluwa007/Signlytic-Overlay/releases/download/v0.4.4/signlytic-extension.zip)** or see the [install page](https://signlytic-ai-website.vercel.app/extension).
+**[Download Beta v0.4.5](https://github.com/Iyanuoluwa007/Signlytic-Overlay/releases/download/v0.4.5/signlytic-extension.zip)** or see the [install page](https://signlytic-ai-website.vercel.app/extension).
 
 See the [`Extension/`](./Extension) folder for source code and install instructions.
 

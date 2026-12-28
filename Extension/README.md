@@ -1,6 +1,6 @@
 # Signlytic Overlay - Chrome Extension
 
-**Version:** 0.4.4 (Beta)
+**Version:** 0.4.5 (Beta)
 **Browser:** Chrome (Chromium-based browsers)
 **Install:** Manual (Load Unpacked)
 
@@ -8,7 +8,7 @@
 
 ## Download
 
-**[Download Beta v0.4.4](https://github.com/Iyanuoluwa007/Signlytic-Overlay/releases/download/v0.4.4/signlytic-extension.zip)**
+**[Download Beta v0.4.5](https://github.com/Iyanuoluwa007/Signlytic-Overlay/releases/download/v0.4.5/signlytic-extension.zip)**
 or visit the [extension page](https://signlytic-ai-website.vercel.app/extension)
 for install instructions.
 
@@ -30,7 +30,7 @@ The Signlytic icon will appear in your Chrome toolbar.
 ## How to Use
 
 ### Auto-detect mode (default)
-Navigate to any video with captions enabled (YouTube, BBC iPlayer, Netflix etc). The overlay panel appears automatically in the bottom-right corner. Enable captions on the video and signing begins.
+Navigate to any video with captions enabled (YouTube, BBC iPlayer, Netflix etc). The overlay panel appears automatically in the bottom-right corner. Enable captions on the video and signing begins. On these video sites, if no captions appear within 5 seconds, it listens through the microphone instead. On any other website it never uses the microphone unless you choose Microphone mode.
 
 ### Microphone mode
 Select **Microphone** in the popup. Speak in English, and the overlay translates your speech to BSL signing in real time.
