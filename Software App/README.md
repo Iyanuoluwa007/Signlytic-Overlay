@@ -1,14 +1,14 @@
 # Signlytic AI Desktop App
 
-**Status:** Beta. Windows and macOS on 0.3.12.
+**Status:** Beta. Windows and macOS on 0.3.13.
 **Built with:** Electron
 
 ## Download
 
 | Platform | Version | Download |
 |----------|---------|----------|
-| Windows 11 | v0.3.12 beta | **[Signlytic AI Setup 0.3.12.exe](https://github.com/Iyanuoluwa007/Signlytic-Overlay/releases/download/desktop-v0.3.12/Signlytic.AI.Setup.0.3.12.exe)** (108 MB) |
-| macOS 13 or later | v0.3.12 beta | **[Signlytic AI-0.3.12-universal.dmg](https://github.com/Iyanuoluwa007/Signlytic-Overlay/releases/download/desktop-v0.3.12/Signlytic.AI-0.3.12-universal.dmg)** (215 MB, universal) |
+| Windows 11 | v0.3.13 beta | **[Signlytic AI Setup 0.3.13.exe](https://github.com/Iyanuoluwa007/Signlytic-Overlay/releases/download/desktop-v0.3.13/Signlytic.AI.Setup.0.3.13.exe)** (108 MB) |
+| macOS 13 or later | v0.3.13 beta | **[Signlytic AI-0.3.13-universal.dmg](https://github.com/Iyanuoluwa007/Signlytic-Overlay/releases/download/desktop-v0.3.13/Signlytic.AI-0.3.13-universal.dmg)** (215 MB, universal) |
 
 Neither build is code-signed, so each needs talking past the operating system
 once. Windows SmartScreen warns on first run: choose **More info**, then

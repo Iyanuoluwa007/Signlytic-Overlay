@@ -19,8 +19,8 @@ Part of **[Signlytic AI](https://github.com/Iyanuoluwa007/Signlytic_AI)**. This 
 | Product | Platform | Version | Download |
 |---------|----------|---------|----------|
 | Chrome Extension | Chrome | v0.4.9 beta | [signlytic-extension.zip](https://github.com/Iyanuoluwa007/Signlytic-Overlay/releases/download/v0.4.9/signlytic-extension.zip) |
-| Desktop App | Windows 11 | v0.3.12 beta | [Signlytic AI Setup 0.3.12.exe](https://github.com/Iyanuoluwa007/Signlytic-Overlay/releases/download/desktop-v0.3.12/Signlytic.AI.Setup.0.3.12.exe) |
-| Desktop App | macOS 13+ | v0.3.12 beta | [Signlytic AI-0.3.12-universal.dmg](https://github.com/Iyanuoluwa007/Signlytic-Overlay/releases/download/desktop-v0.3.12/Signlytic.AI-0.3.12-universal.dmg) |
+| Desktop App | Windows 11 | v0.3.13 beta | [Signlytic AI Setup 0.3.13.exe](https://github.com/Iyanuoluwa007/Signlytic-Overlay/releases/download/desktop-v0.3.13/Signlytic.AI.Setup.0.3.13.exe) |
+| Desktop App | macOS 13+ | v0.3.13 beta | [Signlytic AI-0.3.13-universal.dmg](https://github.com/Iyanuoluwa007/Signlytic-Overlay/releases/download/desktop-v0.3.13/Signlytic.AI-0.3.13-universal.dmg) |
 
 All are free and need no account. None of the builds are code-signed, so each needs talking past the operating system once. Windows SmartScreen warns on first run: choose **More info**, then **Run anyway**. macOS is stricter: the first time, macOS will refuse to open it. Choose **Done**, then open **System Settings**, **Privacy and Security**, scroll down to **Security**, choose **Open Anyway** next to the message about Signlytic AI, and authenticate. On macOS 13 or 14 you can instead right-click the app and choose Open; on macOS 15 and later that no longer works.
 
@@ -80,11 +80,11 @@ What it reads, sends and stores is in the [privacy statement](./Extension/PRIVAC
 
 BSL signing for your whole computer, not just your browser. It works with video calls, media players and any other desktop application.
 
-**[Download for Windows](https://github.com/Iyanuoluwa007/Signlytic-Overlay/releases/download/desktop-v0.3.12/Signlytic.AI.Setup.0.3.12.exe)** (v0.3.12 beta, 108 MB)
+**[Download for Windows](https://github.com/Iyanuoluwa007/Signlytic-Overlay/releases/download/desktop-v0.3.13/Signlytic.AI.Setup.0.3.13.exe)** (v0.3.13 beta, 108 MB)
 &nbsp;|&nbsp;
-**[Download for macOS](https://github.com/Iyanuoluwa007/Signlytic-Overlay/releases/download/desktop-v0.3.12/Signlytic.AI-0.3.12-universal.dmg)** (v0.3.12 beta, 215 MB universal)
+**[Download for macOS](https://github.com/Iyanuoluwa007/Signlytic-Overlay/releases/download/desktop-v0.3.13/Signlytic.AI-0.3.13-universal.dmg)** (v0.3.13 beta, 215 MB universal)
 
-Both platforms are on 0.3.12, which updates the Electron runtime with its security fixes, signs speech that was missed before, and has the 3D avatar show the letters of words that have no sign.
+Both platforms are on 0.3.13. Signs now blend into one another, a sentence said twice is signed twice, and on the Mac each sentence is captioned once, where earlier Mac builds read every sentence twice.
 
 The two platforms reach the same place by different routes. Windows reads the Live Captions window, which transcribes system audio, so it needs Windows 11 22H2 or newer. macOS has no equivalent window to read, so the app recognises speech itself, from the microphone or from system audio, and feeds the same sentence assembler. Everything after the text arrives is shared.
 
