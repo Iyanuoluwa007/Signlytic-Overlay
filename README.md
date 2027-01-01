@@ -120,7 +120,7 @@ This project is part of the broader **Signlytic AI** system - a bidirectional BS
 ## Author
 
 **Oke Iyanuoluwa Enoch**
-Independent Robotics & AI Systems Engineer
+Founder & Lead AI Engineer
 [LinkedIn](https://www.linkedin.com/in/iyanuoluwa-enoch-oke/) · [GitHub](https://github.com/Iyanuoluwa007)
 
 ---
